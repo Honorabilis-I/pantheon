@@ -17,6 +17,7 @@
       "name": "@repo/api",
       "version": "1.0.50",
       "dependencies": {
+        "@repo/auth": "workspace:*",
         "@repo/database": "workspace:*",
         "elysia": "latest",
       },

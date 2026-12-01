@@ -10,7 +10,8 @@
   },
   "dependencies": {
     "elysia": "latest",
-    "@repo/database": "workspace:*"
+    "@repo/database": "workspace:*",
+    "@repo/auth": "workspace:*"
   },
   "devDependencies": {
     "bun-types": "latest"

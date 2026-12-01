@@ -1,6 +1,10 @@
 import { Elysia } from "elysia";
+import { authPlugin } from "./modules/auth/hander";
 
-const app = new Elysia().get("/", () => "Hello Elysia").listen(3001);
+const app = new Elysia()
+  .get("/", () => "Hello Elysia")
+  .use(authPlugin)
+  .listen(3001);
 
 console.log(
   `🦊 Elysia is running at ${app.server?.hostname}:${app.server?.port}`,
