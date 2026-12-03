@@ -9,9 +9,10 @@
     "dev": "bun run --watch src/index.ts"
   },
   "dependencies": {
-    "elysia": "latest",
+    "@elysia/cors": "^1.4.3",
+    "@repo/auth": "workspace:*",
     "@repo/database": "workspace:*",
-    "@repo/auth": "workspace:*"
+    "elysia": "latest"
   },
   "devDependencies": {
     "bun-types": "latest"
